@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+    <title>PORSCHE</title>
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+      <div class="loader-content">
+        <div class="loader-logo">PORSCHE</div>
+        <div class="loader-spinner">
+          <div class="spinner-ring"></div>
+          <div class="spinner-ring"></div>
+          <div class="spinner-ring"></div>
+        </div>
+        <div class="loader-text">Loading Experience...</div>
+        <div class="loader-progress">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <div class="loader-percentage" id="progressText">0%</div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">PORSCHE</div>
+      <div class="model-name">911 CARRERA</div>
+    </div>
+
+    <!-- Color Configurator UI -->
+    <div class="configurator">
+      <div class="configurator-header">
+        <div class="section-title">EXTERIOR</div>
+        <div class="section-subtitle">Paint to Sample</div>
+      </div>
+
+      <div class="color-grid">
+        <!-- Classic Porsche Colors -->
+        <div class="color-item" onclick="changeCarColor('#000000')">
+          <div
+            class="color-swatch"
+            style="background: #000000; border: 1px solid #444"
+          ></div>
+          <div class="color-name">Jet Black</div>
+        </div>
+        <div class="color-item" onclick="changeCarColor('#E10019')">
+          <div class="color-swatch" style="background: #e10019"></div>
+          <div class="color-name">Guards Red</div>
+        </div>
+
+        <div class="color-item" onclick="changeCarColor('#FFFFFF')">
+          <div
+            class="color-swatch"
+            style="background: #ffffff; border: 1px solid #444"
+          ></div>
+          <div class="color-name">Carrara White</div>
+        </div>
+
+        <div class="color-item" onclick="changeCarColor('#1F4D3B')">
+          <div class="color-swatch" style="background: #1f4d3b"></div>
+          <div class="color-name">British Racing Green</div>
+        </div>
+
+        <div class="color-item" onclick="changeCarColor('#003C71')">
+          <div class="color-swatch" style="background: #003c71"></div>
+          <div class="color-name">Gentian Blue</div>
+        </div>
+
+        <div class="color-item" onclick="changeCarColor('#663399')">
+          <div class="color-swatch" style="background: #663399"></div>
+          <div class="color-name">Amethyst Violet</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Instructions -->
+    <div class="instructions">
+      <div class="instruction-text">DRAG TO ROTATE</div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
